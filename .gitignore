@@ -1,0 +1,29 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Datasets and generated results
+data/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Operating system files
+.DS_Store
+
+# Editor settings
+.vscode/
+.idea/
+
+# Local backup scripts
+ai_extraction_v1.py
+ocr_extraction_v1.py
